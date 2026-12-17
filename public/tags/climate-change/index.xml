@@ -6,8 +6,15 @@
     <description>Recent content in Climate Change on Jeisson Prieto</description>
     <generator>Hugo -- 0.147.4</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 01 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/climate-change/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Local Shocks, Global Ripples: Climate Disruptions in Maritime Trade Networks</title>
+      <link>http://localhost:1313/research/pctrade/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/pctrade/</guid>
+      <description>Trade can moderate climate damages by reallocating production across regions and allowing economies to import from less-affected suppliers. However, climate change can also affect the transportation infrastructure trade depends on. I study how climate-induced capacity constraints at critical transportation nodes affect trade and welfare. The Panama Canal provides a setting to trace this mechanism, as its lock system depends on rainfall-supplied freshwater, making operating capacity sensitive to lake levels. I first use observed hydrological variation to estimate effects on Canal operations and bilateral trade. I then develop a structural maritime network model with endogenous routing to quantify how the hydrological conditions change routes, market access, trade flows, and welfare. The reduced-form results reveal a nonlinear response to water scarcity: a month below the Authority’s 82-foot water-security threshold reduces Canal throughput by about 8%; during those low-water months, bilateral trade falls by approximately 1% for the average Canal-dependent pair, with larger losses where bypassing the Canal requires longer detours and gains along alternative routes. In the structural model, the transport-cost shock associated with a month below 82 feet generates an average trade decline of approximately 4% among Canal-exposed pairs as routing and market access adjust throughout the network. Welfare losses concentrate in Latin America, the Caribbean, and the United States, while some economies along alternative maritime corridors gain. The income-weighted global welfare effect is close to zero, masking substantial redistribution across economies.</description>
+    </item>
     <item>
       <title>Decomposing the growth of historical U.S. agricultural greenhouse gas emissions</title>
       <link>http://localhost:1313/publications/tfp_ghg_usag/</link>
@@ -21,13 +28,6 @@
       <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/publications/milkclimate/</guid>
       <description>Studies analyzing the impact of climate change on agriculture mostly emphasize effects on production quantity, overlooking potential impacts on quality and nutritional content. We explore this question in the context of U.S. milk production which represents about 20% of national animal products. We link individual lactation records for over 6.5 million cows over 2007-2016 with high-resolution weather data to estimate the nonlinear effects of heat on both milk yield and quality (composition in fat and protein). While milk yield declines sharply only when the Temperature-Humidity Index (THI) exceeds 70 (primarily in the summer), milk quality decreases steadily with rising THI (throughout the year). Combining these findings indicates that estimates of heat damages that ignore quality effects –common in the literature– underestimate total economic losses by at least a factor of two. We also find that the sensitivity of both milk yield and quality to heat varies little with cow age, farm size, region of the country, or period in the sample, suggesting there has been little progress in adapting U.S. dairy systems to a warming climate.</description>
-    </item>
-    <item>
-      <title>Local Shocks, Global Ripples: Climate Disruptions in Maritime Trade Networks</title>
-      <link>http://localhost:1313/research/pctrade/</link>
-      <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/research/pctrade/</guid>
-      <description>Trade can moderate climate damages by reallocating production across regions and allowing economies to import from less-affected suppliers. However, climate change can also affect the transportation infrastructure trade depends on. I study how climate-induced capacity constraints at critical transportation nodes affect trade and welfare. The Panama Canal provides a setting to trace this mechanism, as its lock system depends on rainfall-supplied freshwater, making operating capacity sensitive to lake levels. I first use observed hydrological variation to estimate effects on Canal operations and bilateral trade. I then develop a structural maritime network model with endogenous routing to quantify how the hydrological conditions change routes, market access, trade flows, and welfare. The reduced-form results reveal a nonlinear response to water scarcity: a month below the Authority’s 82-foot water-security threshold reduces Canal throughput by about 8%; during those low-water months, bilateral trade falls by approximately 1% for the average Canal-dependent pair, with larger losses where bypassing the Canal requires longer detours and gains along alternative routes. In the structural model, the transport-cost shock associated with a month below 82 feet generates an average trade decline of approximately 4% among Canal-exposed pairs as routing and market access adjust throughout the network. Welfare losses concentrate in Latin America, the Caribbean, and the United States, while some economies along alternative maritime corridors gain. The income-weighted global welfare effect is close to zero, masking substantial redistribution across economies.</description>
     </item>
     <item>
       <title>Silvopasture serves as a safety net for environmental and social stressors</title>
