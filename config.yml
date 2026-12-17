@@ -7,6 +7,10 @@ enableRobotsTXT: true
 pagination:
   pagerSize: 20
 
+imaging:
+  quality: 95
+  resampleFilter: Lanczos
+
 taxonomies:
     tag: tags
 
@@ -54,8 +58,8 @@ params:
           title: Jeisson Prieto
           subtitle: "I’m a **PhD candidate** in **Applied Economics & Management** at **Cornell University**. My research lies at the intersection of **Climate Change**, **International Trade**, **Water Resources**, and **Computational Sustainability**. Before starting my PhD, I completed a Master’s in Applied Mathematics and a Bachelor’s in Computer and Systems Engineering at the Universidad Nacional de Colombia."
           imageUrl: "jp2276_squared.jpeg"
-          imageWidth: 160"
-          imageHeight: 160"
+          # imageWidth: 160"
+          # imageHeight: 160"
           buttons:
             - name: Working papers
               url: research/
